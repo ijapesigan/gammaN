@@ -1,8 +1,7 @@
 ## ---- test-gammaN-gamma-n-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
 
@@ -50,9 +49,15 @@ lapply(
         )
         expected <- matrix(
           data = c(
-            2 * 2 * 2, 2 * 2 * 1, 2 * 1 * 1,
-            2 * 2 * 1, 2 * 3 + 1 * 1, 2 * 1 * 3,
-            2 * 1 * 1, 2 * 1 * 3, 2 * 3 * 3
+            2 * 2 * 2,
+            2 * 2 * 1,
+            2 * 1 * 1,
+            2 * 2 * 1,
+            2 * 3 + 1 * 1,
+            2 * 1 * 3,
+            2 * 1 * 1,
+            2 * 1 * 3,
+            2 * 3 * 3
           ),
           nrow = 3
         )

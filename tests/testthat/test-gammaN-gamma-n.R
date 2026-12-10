@@ -1,8 +1,7 @@
 ## ---- test-gammaN-gamma-n
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
 
@@ -35,9 +34,15 @@ lapply(
         s22 <- sigmacap[2, 2]
         expected <- matrix(
           data = c(
-            2 * s11^2, 2 * s11 * s21, 2 * s21^2,
-            2 * s11 * s21, s11 * s22 + s21^2, 2 * s21 * s22,
-            2 * s21^2, 2 * s21 * s22, 2 * s22^2
+            2 * s11^2,
+            2 * s11 * s21,
+            2 * s21^2,
+            2 * s11 * s21,
+            s11 * s22 + s21^2,
+            2 * s21 * s22,
+            2 * s21^2,
+            2 * s21 * s22,
+            2 * s22^2
           ),
           nrow = 3
         )
@@ -118,8 +123,7 @@ lapply(
 ## ---- test-gammaN-gamma-n-error
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
     testthat::test_that(

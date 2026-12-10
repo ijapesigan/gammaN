@@ -42,8 +42,10 @@
 #' @family gammaN Functions
 #' @keywords gammaN gamma
 #' @export
-GammaN <- function(x,
-                   consistent = TRUE) {
+GammaN <- function(
+  x,
+  consistent = TRUE
+) {
   stopifnot(
     is.numeric(x = x) || is.data.frame(x = x),
     is.logical(x = consistent),
