@@ -1,7 +1,7 @@
 gammaN
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-10 19:19:56
+2026-12-10 19:52:42
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
